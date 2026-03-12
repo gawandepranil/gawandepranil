@@ -56,9 +56,9 @@
 
 ### 📫 Connect With Me
 
-LinkedIn: https://linkedin.com/in/YOUR-LINK  
+LinkedIn: https://www.linkedin.com/in/pranilgawande/  
 
-Email: yourmail@gmail.com
+Email: pranilg24104@gmail.com
 
 ---
 
